@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EP Lashes | Pestañas y Cejas</title>
+    <meta
+      name="description"
+      content="EP Lashes - Extensiones de pestañas, cejas y henna. Elegí tu servicio y agendá por WhatsApp."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header id="inicio" class="hero">
+      <nav class="nav container">
+        <a class="brand" href="#inicio">
+          <img src="./assets/logo-ep-circle.png" alt="Logo EP" />
+          <span>EP Lashes</span>
+        </a>
+        <div class="nav__links">
+          <a href="#inicio">Inicio</a>
+          <a href="#servicios">Servicios</a>
+          <a href="#agendar">Agendar</a>
+          <a href="#duena">Sobre mí</a>
+        </div>
+      </nav>
+
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow">Pestañas - Cejas</p>
+          <h1>Adiós rimel, hola pestañas</h1>
+          <p>
+            Realzá tu mirada con un servicio delicado y personalizado. Extensiones de pestañas,
+            diseño y perfilado de cejas, y cejas con henna.
+          </p>
+          <a class="btn-soft" href="#agendar">Quiero agendar</a>
+        </div>
+        <div class="hero__image">
+          <img src="./assets/volumen3d.png" alt="Servicio de extensiones de pestañas" />
+        </div>
+      </div>
+    </header>
+
+    <section class="gallery container">
+      <article class="gallery__item tall">
+        <img src="./assets/look1.png" alt="Resultado de extensiones de pestañas en primer plano" />
+      </article>
+      <article class="gallery__item">
+        <img src="./assets/look2.png" alt="Resultado natural de extensiones de pestañas" />
+      </article>
+      <article class="gallery__item">
+        <img src="./assets/henna.png" alt="Diseño y perfilado de cejas con henna" />
+      </article>
+    </section>
+
+    <main class="container">
+      <section id="servicios" class="section">
+        <div class="section__title">
+          <p class="eyebrow">Servicios y precios</p>
+          <h2>Elegí lo que querés hacerte</h2>
+        </div>
+        <div class="services-grid">
+          <article class="card">
+            <h3>Pestañas</h3>
+            <div id="group-pestanas" class="service-list"></div>
+          </article>
+
+          <article class="card">
+            <h3>Mantenimiento</h3>
+            <div id="group-mantenimiento" class="service-list"></div>
+          </article>
+
+          <article class="card">
+            <h3>Cejas y adicionales</h3>
+            <div id="group-cejas" class="service-list"></div>
+          </article>
+        </div>
+      </section>
+
+      <section id="agendar" class="section booking">
+        <div class="section__title">
+          <p class="eyebrow">Agendá en un click</p>
+          <h2>Armá tu mensaje para WhatsApp</h2>
+        </div>
+
+        <div class="booking-grid">
+          <aside class="card summary">
+            <div class="input-group">
+              <label for="client-name">Tu nombre</label>
+              <input id="client-name" type="text" placeholder="Ej: Sofía" />
+            </div>
+
+            <div class="input-group">
+              <label for="business-phone">WhatsApp de EP Lashes</label>
+              <input id="business-phone" type="text" placeholder="598XXXXXXXX (solo números)" />
+            </div>
+
+            <ul id="selected-list" class="selected-list">
+              <li class="placeholder">Todavía no seleccionaste servicios.</li>
+            </ul>
+
+            <div class="total">
+              <span>Total estimado</span>
+              <strong id="total-price">$0</strong>
+            </div>
+
+            <button id="whatsapp-btn" class="btn-primary" type="button">Enviar consulta por WhatsApp</button>
+            <a
+              class="btn-secondary"
+              href="https://instagram.com/ep.lashes.uy"
+              target="_blank"
+              rel="noopener noreferrer"
+              >Escribirme por Instagram</a
+            >
+            <p id="helper-text" class="helper-text">
+              Completá el WhatsApp de EP Lashes y elegí al menos un servicio.
+            </p>
+          </aside>
+
+          <article class="card rules-card">
+            <h3>Importante a tener en cuenta</h3>
+            <ul>
+              <li>Sin acompañantes.</li>
+              <li>Venir sin maquillaje ni máscara de pestañas.</li>
+              <li>Tolerancia máxima: 15 minutos.</li>
+              <li>Cancelaciones con mínimo 24 hs de anticipación.</li>
+              <li>Mantenimiento ideal entre 15 y 21 días.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="duena" class="section about">
+        <div class="section__title">
+          <p class="eyebrow">Sobre la dueña</p>
+          <h2>Atención profesional y personalizada</h2>
+        </div>
+
+        <div class="about-grid">
+          <article class="card about-copy">
+            <p>
+              Soy Eugenia y me especializo en pestañas y cejas para que te sientas hermosa todos los
+              días. Trabajo con técnica, delicadeza y enfoque en un resultado que se adapte a tu
+              mirada.
+            </p>
+            <p>
+              Me capacité en extensiones de pestañas, diseño y perfilado de cejas, y aplicación de
+              henna para darte un servicio seguro y de calidad.
+            </p>
+          </article>
+          <article class="card certs">
+            <img src="./assets/certificado-pestanas.png" alt="Certificado en extensiones de pestañas" />
+            <img src="./assets/certificado-cejas.png" alt="Certificado en diseño y perfilado de cejas con henna" />
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>EP Lashes · Pestañas y cejas · Un mimo para vos.</p>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
